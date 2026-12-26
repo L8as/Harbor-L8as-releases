@@ -9,7 +9,7 @@ Harbor does not host or provide any videos. You choose which add-ons to use. Har
 | Your device | File |
 |---|---|
 | Windows 10 or 11 (64-bit) | [Harbor for Windows](https://github.com/L8as/Harbor-L8as-releases/releases/download/v0.9.272/Harbor_0.9.272_x64-setup.exe) |
-| Android phone or tablet (Android 8 or newer, 64-bit) | [Harbor for Android](https://github.com/L8as/Harbor-L8as-releases/releases/download/v0.9.272/Harbor_0.9.272_android.apk) |
+| Android phone or tablet (Android 8 or newer, 64-bit) | [Harbor for Android](https://github.com/L8as/Harbor-L8as-releases/releases/download/v0.9.272/Harbor_0.9.273_android.apk) |
 
 All versions and what changed in each are on the [releases page](https://github.com/L8as/Harbor-L8as-releases/releases).
 
@@ -23,7 +23,7 @@ All versions and what changed in each are on the [releases page](https://github.
 
 1. Download the APK file on your phone and open it.
 2. Your phone asks you to allow installing from your browser. Allow it, then install.
-3. To update, download the newer file from this page and install it over the old one. Your settings stay.
+3. The app tells you when there is an update and installs it for you. Your settings stay. (If you have version 0.9.272, download the newer file from this page and install it over the old one, once.)
 
 ## Built with
 
