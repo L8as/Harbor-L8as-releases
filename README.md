@@ -8,8 +8,8 @@ Harbor does not host or provide any videos. You choose which add-ons to use. Har
 
 | Your device | File |
 |---|---|
-| Windows 10 or 11 (64-bit) | [Harbor for Windows](https://github.com/L8as/Harbor-L8as-releases/releases/download/v0.9.278/Harbor_0.9.278_x64-setup.exe) |
-| Android phone or tablet (Android 8 or newer, 64-bit) | [Harbor for Android](https://github.com/L8as/Harbor-L8as-releases/releases/download/v0.9.278/Harbor_0.9.278_android.apk) |
+| Windows 10 or 11 (64-bit) | [Harbor for Windows](https://github.com/L8as/Harbor-L8as-releases/releases/download/v0.9.279/Harbor_0.9.279_x64-setup.exe) |
+| Android phone or tablet (Android 8 or newer, 64-bit) | [Harbor for Android](https://github.com/L8as/Harbor-L8as-releases/releases/download/v0.9.279/Harbor_0.9.279_android.apk) |
 
 All versions and what changed in each are on the [releases page](https://github.com/L8as/Harbor-L8as-releases/releases).
 
